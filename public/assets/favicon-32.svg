@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <!-- Minimal truck -->
+  <rect x="4" y="13" width="16" height="9" rx="2" fill="#3b82f6"/>
+  <path d="M20 15 L20 22 L28 22 L28 18 Q28 15 25 15 Z" fill="#3b82f6" opacity="0.85"/>
+  <circle cx="8" cy="23" r="2.5" fill="#0f172a"/>
+  <circle cx="8" cy="23" r="1.5" fill="#06b6d4"/>
+  <circle cx="23" cy="23" r="2.5" fill="#0f172a"/>
+  <circle cx="23" cy="23" r="1.5" fill="#06b6d4"/>
+  <!-- Pin dot -->
+  <circle cx="12" cy="9" r="3" fill="#10b981"/>
+</svg>

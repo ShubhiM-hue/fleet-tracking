@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#8b5cf6" opacity="0.12"/>
+  <!-- Gas cylinder -->
+  <rect x="11" y="9" width="10" height="16" rx="5" fill="none" stroke="#8b5cf6" stroke-width="1.8"/>
+  <path d="M14 9 L14 7 L18 7 L18 9" stroke="#8b5cf6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <text x="16" y="20" text-anchor="middle" font-family="system-ui,sans-serif"
+        font-size="7" font-weight="700" fill="#8b5cf6">CNG</text>
+</svg>

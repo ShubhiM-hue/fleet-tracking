@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="og-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0d14"/>
+      <stop offset="100%" stop-color="#0f2040"/>
+    </linearGradient>
+    <linearGradient id="og-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="og-glow">
+      <feGaussianBlur stdDeviation="30" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+
+  <!-- Grid -->
+  <g stroke="#3b82f6" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+  </g>
+
+  <!-- Glow blobs -->
+  <ellipse cx="350" cy="315" rx="300" ry="200" fill="#3b82f6" opacity="0.05" filter="url(#og-glow)"/>
+  <ellipse cx="900" cy="315" rx="250" ry="180" fill="#06b6d4" opacity="0.04" filter="url(#og-glow)"/>
+
+  <!-- Left: big truck illustration -->
+  <g transform="translate(80, 180)">
+    <!-- Cargo -->
+    <rect x="0" y="40" width="220" height="110" rx="12" fill="#3b82f6" opacity="0.15"
+          stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.4"/>
+    <!-- Cab -->
+    <path d="M220 60 L220 150 L310 150 L310 100 Q310 60 280 60 Z"
+          fill="#3b82f6" opacity="0.2" stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.4"/>
+    <!-- Windshield -->
+    <path d="M230 72 L230 106 L302 106 L302 94 Q300 72 280 72 Z" fill="#0f172a" opacity="0.5"/>
+    <!-- Wheels -->
+    <circle cx="60" cy="164" r="26" fill="#1e293b" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.4"/>
+    <circle cx="60" cy="164" r="14" fill="#3b82f6" opacity="0.3"/>
+    <circle cx="245" cy="164" r="26" fill="#1e293b" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.4"/>
+    <circle cx="245" cy="164" r="14" fill="#3b82f6" opacity="0.3"/>
+    <!-- Speed lines -->
+    <g stroke="#f8fafc" stroke-opacity="0.08" stroke-width="3" stroke-linecap="round">
+      <line x1="-60" y1="90" x2="-10" y2="90"/>
+      <line x1="-75" y1="110" x2="-15" y2="110"/>
+      <line x1="-50" y1="130" x2="-8" y2="130"/>
+    </g>
+  </g>
+
+  <!-- Location pins floating -->
+  <g opacity="0.7">
+    <path d="M450 140 C444 140 438 146 438 153 C438 162 450 172 450 172 C450 172 462 162 462 153 C462 146 456 140 450 140Z" fill="#10b981"/>
+    <circle cx="450" cy="153" r="5" fill="#f8fafc" opacity="0.9"/>
+    <path d="M540 100 C534 100 528 106 528 113 C528 122 540 132 540 132 C540 132 552 122 552 113 C552 106 546 100 540 100Z" fill="#f59e0b"/>
+    <circle cx="540" cy="113" r="5" fill="#f8fafc" opacity="0.9"/>
+    <!-- Route line -->
+    <path d="M450 172 C470 210 510 190 540 132" stroke="#06b6d4" stroke-width="1.5"
+          stroke-dasharray="6 4" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- Right: text content -->
+  <text x="620" y="230" font-family="system-ui,-apple-system,sans-serif"
+        font-size="52" font-weight="800" fill="#f8fafc">FleetTrack</text>
+  <text x="620" y="285" font-family="system-ui,-apple-system,sans-serif"
+        font-size="52" font-weight="800" fill="url(#og-accent)">Platform</text>
+  <text x="622" y="340" font-family="system-ui,-apple-system,sans-serif"
+        font-size="20" fill="#64748b">Real-time fleet management for modern logistics</text>
+
+  <!-- Feature pills -->
+  <g transform="translate(620, 375)">
+    <rect x="0" y="0" width="110" height="32" rx="16" fill="#3b82f6" opacity="0.12"
+          stroke="#3b82f6" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="55" y="21" text-anchor="middle" font-family="system-ui,sans-serif"
+          font-size="13" fill="#3b82f6">Live Map</text>
+
+    <rect x="122" y="0" width="130" height="32" rx="16" fill="#10b981" opacity="0.12"
+          stroke="#10b981" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="187" y="21" text-anchor="middle" font-family="system-ui,sans-serif"
+          font-size="13" fill="#10b981">Driver Interface</text>
+
+    <rect x="264" y="0" width="120" height="32" rx="16" fill="#8b5cf6" opacity="0.12"
+          stroke="#8b5cf6" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="324" y="21" text-anchor="middle" font-family="system-ui,sans-serif"
+          font-size="13" fill="#8b5cf6">Inventory</text>
+  </g>
+
+  <!-- Bottom border accent -->
+  <rect x="0" y="618" width="1200" height="12" rx="0" fill="url(#og-accent)" opacity="0.6"/>
+</svg>

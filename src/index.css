@@ -1,0 +1,116 @@
+@import 'leaflet/dist/leaflet.css';
+
+.leaflet-popup-content-wrapper {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 14px;
+  padding: 16px;
+  width: 220px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+.leaflet-popup-content {
+  margin: 0;
+  width: 100% !important;
+  min-width: 0;
+}
+.leaflet-popup-tip {
+  background: hsl(var(--card));
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 96%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 20% 37%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 221 83% 53%;
+    --destructive: 0 73% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 221 83% 53%;
+    --radius: 0.5rem;
+    --accent2: 188 92% 36%;
+    --success: 160 84% 32%;
+    --warning: 32 95% 44%;
+  }
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 0 0% 98%;
+    --card: 222 47% 14%;
+    --card-foreground: 0 0% 98%;
+    --popover: 222 47% 14%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 221 83% 53%;
+    --accent2: 188 92% 45%;
+    --success: 160 84% 40%;
+    --warning: 32 95% 50%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer components {
+  .nav-item-active {
+    background: linear-gradient(135deg, hsl(221 83% 53% / 0.08), hsl(188 92% 36% / 0.05));
+    color: hsl(221 83% 53%);
+    border: 1px solid hsl(221 83% 53% / 0.15);
+    position: relative;
+  }
+  .nav-item-active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 60%;
+    background: linear-gradient(hsl(221 83% 53%), hsl(188 92% 36%));
+    border-radius: 0 3px 3px 0;
+  }
+  .dark .nav-item-active {
+    background: linear-gradient(135deg, hsl(221 83% 53% / 0.15), hsl(188 92% 36% / 0.08));
+    border-color: hsl(221 83% 53% / 0.25);
+  }
+  .btn-gradient {
+    background: linear-gradient(135deg, hsl(221 83% 53%), hsl(221 83% 38%));
+    color: white;
+    border: none;
+    box-shadow: 0 4px 14px hsl(221 83% 53% / 0.35);
+  }
+  .btn-gradient:hover {
+    opacity: 0.95;
+    background: linear-gradient(135deg, hsl(221 83% 48%), hsl(221 83% 33%));
+  }
+}

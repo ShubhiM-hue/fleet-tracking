@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="truck" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="20" flood-color="#3b82f6" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- Icon content scaled 1.3x from center for larger app icon -->
+  <g transform="translate(256 256) scale(1.3) translate(-256 -256)">
+    <!-- Subtle grid lines -->
+    <g stroke="#3b82f6" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="128" x2="512" y2="128"/>
+      <line x1="0" y1="256" x2="512" y2="256"/>
+      <line x1="0" y1="384" x2="512" y2="384"/>
+      <line x1="128" y1="0" x2="128" y2="512"/>
+      <line x1="256" y1="0" x2="256" y2="512"/>
+      <line x1="384" y1="0" x2="384" y2="512"/>
+    </g>
+
+    <!-- Glow blob -->
+    <ellipse cx="256" cy="270" rx="180" ry="140" fill="url(#glow)"/>
+
+    <!-- Truck body -->
+    <g filter="url(#shadow)">
+      <!-- Cargo box -->
+      <rect x="110" y="200" width="210" height="120" rx="12" fill="url(#truck)"/>
+      <!-- Cab -->
+      <path d="M320 220 L320 320 L400 320 L400 260 Q400 220 370 220 Z" fill="#3b82f6" opacity="0.9"/>
+      <!-- Windshield -->
+      <path d="M330 230 L330 270 L392 270 L392 255 Q390 232 372 230 Z" fill="#0f172a" opacity="0.6" rx="4"/>
+      <!-- Cab detail line -->
+      <line x1="320" y1="280" x2="400" y2="280" stroke="#f8fafc" stroke-opacity="0.15" stroke-width="2"/>
+    </g>
+
+    <!-- Wheels -->
+    <circle cx="175" cy="330" r="32" fill="#0f172a"/>
+    <circle cx="175" cy="330" r="22" fill="#1e293b"/>
+    <circle cx="175" cy="330" r="10" fill="#3b82f6"/>
+    <circle cx="355" cy="330" r="32" fill="#0f172a"/>
+    <circle cx="355" cy="330" r="22" fill="#1e293b"/>
+    <circle cx="355" cy="330" r="10" fill="#3b82f6"/>
+
+    <!-- Undercarriage -->
+    <rect x="108" y="314" width="302" height="14" rx="7" fill="#0f172a" opacity="0.5"/>
+
+    <!-- Location pin (on top of cargo) -->
+    <g transform="translate(200, 130)">
+      <path d="M28 0 C12.5 0 0 12.5 0 28 C0 49 28 68 28 68 C28 68 56 49 56 28 C56 12.5 43.5 0 28 0Z"
+            fill="#10b981" opacity="0.95"/>
+      <circle cx="28" cy="28" r="13" fill="#f8fafc" opacity="0.9"/>
+      <!-- Signal rings -->
+      <circle cx="28" cy="28" r="22" fill="none" stroke="#10b981" stroke-width="2" opacity="0.4"/>
+      <circle cx="28" cy="28" r="34" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.2"/>
+    </g>
+
+    <!-- Speed lines -->
+    <g stroke="#f8fafc" stroke-opacity="0.12" stroke-width="3" stroke-linecap="round">
+      <line x1="60" y1="240" x2="100" y2="240"/>
+      <line x1="50" y1="260" x2="95" y2="260"/>
+      <line x1="65" y1="280" x2="105" y2="280"/>
+    </g>
+  </g>
+</svg>

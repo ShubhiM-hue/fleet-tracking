@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#3b82f6" opacity="0.12"/>
+  <!-- Fuel pump -->
+  <rect x="8" y="10" width="10" height="14" rx="2" fill="none" stroke="#3b82f6" stroke-width="1.8"/>
+  <path d="M18 14 L22 12 L22 20 L20 20" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <rect x="10" y="14" width="6" height="4" rx="1" fill="#3b82f6" opacity="0.6"/>
+  <path d="M11 24 L21 24" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
